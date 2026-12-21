@@ -1,0 +1,52 @@
+[
+    {
+        "question": "Which HTML element is used to create a hyperlink?",
+        "options": ["<link>", "<a>", "<href>", "<url>"],
+        "answer": 1
+    },
+    {
+        "question": "Which CSS property controls the space outside an element's border?",
+        "options": ["padding", "spacing", "margin", "border-spacing"],
+        "answer": 2
+    },
+    {
+        "question": "Which JavaScript method adds an item to the end of an array?",
+        "options": ["push()", "pop()", "shift()", "slice()"],
+        "answer": 0
+    },
+    {
+        "question": "Which HTML attribute provides alternative text for an image?",
+        "options": ["title", "src", "alt", "href"],
+        "answer": 2
+    },
+    {
+        "question": "Which CSS property changes the background color of an element?",
+        "options": ["color", "background-color", "bg-color", "background-style"],
+        "answer": 1
+    },
+    {
+        "question": "Which JavaScript operator checks both value and type equality?",
+        "options": ["=", "==", "===", "!="],
+        "answer": 2
+    },
+    {
+        "question": "Which HTML element is used to create an unordered list?",
+        "options": ["<ol>", "<li>", "<list>", "<ul>"],
+        "answer": 3
+    },
+    {
+        "question": "Which JavaScript method converts a JSON string into a JavaScript object?",
+        "options": ["JSON.stringify()", "JSON.parse()", "JSON.convert()", "JSON.object()"],
+        "answer": 1
+    },
+    {
+        "question": "Which CSS property controls the size of text?",
+        "options": ["font-size", "text-style", "font-weight", "text-size"],
+        "answer": 0
+    },
+    {
+        "question": "Which JavaScript keyword is used to define an asynchronous function?",
+        "options": ["wait", "promise", "async", "await"],
+        "answer": 2
+    }
+]
