@@ -45,34 +45,34 @@ function App() {
   }
 
   return (
-    <>
-      {screen === "start" && (
-        <StartScreen
-          onStart={startQuiz}
-          loadError={loadError}
-          isLoading={questions.length === 0 && !loadError}
-        />
-      )}
+  <div className="flex min-h-screen items-center justify-center bg-gray-100 p-4">
+    {screen === "start" && (
+      <StartScreen
+        onStart={startQuiz}
+        loadError={loadError}
+        isLoading={questions.length === 0 && !loadError}
+      />
+    )}
 
-      {screen === "quiz" && (
-        <QuizScreen
-          key={currentIndex}
-          question={questions[currentIndex]}
-          currentIndex={currentIndex}
-          total={questions.length}
-          onNext={handleNext}
-        />
-      )}
+    {screen === "quiz" && (
+      <QuizScreen
+        key={currentIndex}
+        question={questions[currentIndex]}
+        currentIndex={currentIndex}
+        total={questions.length}
+        onNext={handleNext}
+      />
+    )}
 
-      {screen === "result" && (
-        <ResultScreen
-          score={score}
-          total={questions.length}
-          onRestart={startQuiz}
-        />
-      )}
-    </>
-  );
+    {screen === "result" && (
+      <ResultScreen
+        score={score}
+        total={questions.length}
+        onRestart={startQuiz}
+      />
+    )}
+  </div>
+);
 }
 
 export default App;

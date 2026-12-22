@@ -1,13 +1,17 @@
 function StartScreen({ onStart, loadError, isLoading }) {
   return (
-    <div className="start-screen">
-      <h1>Quiz Master</h1>
-      <p>
+    <div className="w-full max-w-lg rounded-xl bg-white p-10 text-center shadow-md">
+      <h1 className="mb-2.5 text-3xl font-bold">Quiz Master</h1>
+      <p className="mb-6 text-gray-600">
         {loadError
           ? "Questions load garna sakiena 😢 (questions.json check gara)"
           : "Test your knowledge and challenge yourself!"}
       </p>
-      <button id="start-btn" onClick={onStart} disabled={loadError || isLoading}>
+      <button
+        onClick={onStart}
+        disabled={loadError || isLoading}
+        className="cursor-pointer rounded-lg bg-indigo-600 px-7 py-3 text-base text-white enabled:hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-indigo-300"
+      >
         {isLoading ? "Loading..." : "Start Quiz"}
       </button>
     </div>
