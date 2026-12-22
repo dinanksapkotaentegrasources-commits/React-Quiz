@@ -4,7 +4,7 @@ function StartScreen({ onStart, loadError, isLoading }) {
       <h1 className="mb-2.5 text-3xl font-bold">Quiz Master</h1>
       <p className="mb-6 text-gray-600">
         {loadError
-          ? "Questions load garna sakiena 😢 (questions.json check gara)"
+          ? <p className="text-red-600">Can't load questions<span className="text-gray-900">(Check your questions.json)</span></p>
           : "Test your knowledge and challenge yourself!"}
       </p>
       <button
